@@ -9,15 +9,264 @@ export const articleCategories = [
  { id: 'tax', title: 'Daně a nemovitosti', servicePath: '/odhad-pro-vlastni-potrebu', serviceLabel: 'Ocenění pro vlastní potřebu', enquiryType: 'Pro vlastní potřebu' },
 ] as const
 export type ArticleCategory = typeof articleCategories[number]['id']
-export type ArticleBlock = { type: 'heading' | 'subheading' | 'paragraph'; text: string; id?: string } | { type: 'list'; items: string[] }
+export type ArticleBlock = { type: 'heading' | 'subheading' | 'paragraph'; text: string; id?: string } | { type: 'list'; items: string[] } | { type: 'figure'; imageIndex: number; caption: string; source: string } | { type: 'table'; headers: string[]; rows: string[][] }
 type ArticleImage = {
  src: `/${string}.webp`
  width: number
  height: number
  alt: Record<Locale, string>
 }
-export type Article = { slug: string; title: string; seoTitle: string; description: string; cardDescription: string; intro: string; category: ArticleCategory; publishedAt?: string; image?: ArticleImage; cardImage?: ArticleImage; bodyImage?: ArticleImage & { beforeBlock: string }; blocks: ArticleBlock[] }
+export type Article = { slug: string; title: string; seoTitle: string; description: string; cardDescription: string; intro: string; category: ArticleCategory; publishedAt?: string; image?: ArticleImage; cardImage?: ArticleImage; figures?: ArticleImage[]; bodyImage?: ArticleImage & { beforeBlock: string }; blocks: ArticleBlock[] }
 export const articles: Article[] = [
+  {
+    "slug": "uzemni-plan-hodnota-pozemku",
+    "publishedAt": "2026-11-29",
+    "figures": [
+      {
+        "src": "/images/clanky/uzemni-plan-pred.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": {
+          "cs": "Modelový územní plán před změnou. Pozemky A až F jsou v zemědělských plochách.",
+          "en": "Model plan before the change. Plots A to F are in agricultural areas.",
+          "de": "Modellplan vor der Änderung. Die Grundstücke A bis F liegen in landwirtschaftlichen Flächen."
+        }
+      },
+      {
+        "src": "/images/clanky/uzemni-plan-po.webp",
+        "width": 1536,
+        "height": 1024,
+        "alt": {
+          "cs": "Modelový plán po změně. A je v ploše pro bydlení, C ve výrobě a skladování a E v koridoru obchvatu.",
+          "en": "Model plan after the change. A is designated for housing, C for industry and storage, and E lies in the bypass corridor.",
+          "de": "Modellplan nach der Änderung. A liegt in der Wohnbaufläche, C in der Fläche für Produktion und Lagerung und E im Korridor der Umgehungsstraße."
+        }
+      },
+      {
+        "src": "/images/clanky/uzemni-plan-regulativy.webp",
+        "width": 1072,
+        "height": 1496,
+        "alt": {
+          "cs": "Výřez z územního plánu Všenor s přípustným využitím a prostorovými podmínkami plochy BI.",
+          "en": "Excerpt from the Všenory plan showing permitted uses and building rules for single-family housing.",
+          "de": "Auszug aus dem Plan von Všenory mit zulässigen Nutzungen und Bauvorgaben für Einfamilienhausgebiete."
+        }
+      }
+    ],
+    "title": "Územní plán – co to je a jak ovlivňuje hodnotu pozemku?",
+    "seoTitle": "Územní plán a hodnota pozemku | Ing. Aleš Vachuška",
+    "description": "Jak může územní plán změnit hodnotu pozemku? Modelový příklad ukazuje rozdíl mezi zemědělskou půdou, zastavitelnou plochou a zasíťovaným pozemkem.",
+    "cardDescription": "Jak územní plán, přístup a inženýrské sítě ovlivňují cenu pozemku.",
+    "intro": "Územní plán je dokument, který stanovuje prostorové uspořádání obce, možnosti využití jejího území a směr jejího budoucího rozvoje.\n\nJe možné, že vlastníte nebo jste zdědili zemědělské pozemky, které nový územní plán obce vymezil pro jiné využití. Může se jednat například o plochy určené pro výrobu a skladování, výstavbu silničního obchvatu nebo nové plochy určené pro bydlení.\n\nJaký vliv má ale taková změna na aktuální hodnotu pozemku?",
+    "blocks": [
+      {
+        "type": "heading",
+        "text": "Modelový příklad změny územního plánu"
+      },
+      {
+        "type": "paragraph",
+        "text": "Pro lepší pochopení si představme šest vlastníků pozemků označených písmeny A, B, C, D, E a F. Všechny pozemky jsou původně součástí zemědělských ploch, jsou obhospodařovány zemědělskou společností a vztahuje se na ně pachtovní smlouva."
+      },
+      {
+        "type": "figure",
+        "imageIndex": 0,
+        "caption": "Obrázek č. 1 – Stav před změnou územního plánu",
+        "source": "Zdroj: vlastní zpracování – modelový příklad."
+      },
+      {
+        "type": "paragraph",
+        "text": "Obec se v rámci svého budoucího rozvoje rozhodla vymezit nové plochy pro bydlení, výrobu a skladování a koridor pro výstavbu silničního obchvatu."
+      },
+      {
+        "type": "figure",
+        "imageIndex": 1,
+        "caption": "Obrázek č. 2 – Stav po změně územního plánu",
+        "source": "Zdroj: vlastní zpracování – modelový příklad."
+      },
+      {
+        "type": "paragraph",
+        "text": "Přestože jednotlivé dvojice pozemků bezprostředně sousedí, jejich možnosti budoucího využití se výrazně změnily."
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Pozemek A** byl zahrnut do zastavitelné plochy určené pro bydlení, zatímco pozemek B zůstává zemědělskou půdou.",
+          "**Pozemek C** byl zahrnut do plochy určené pro výrobu a skladování, zatímco pozemek D zůstává zemědělskou půdou.",
+          "**Pozemek E** byl zahrnut do koridoru dopravní infrastruktury pro budoucí obchvat obce, zatímco pozemek F zůstává zemědělskou půdou."
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Zajímavé je, že se změnou územního plánu se v praxi na samotných pozemcích nemusí vůbec nic změnit. Všechny pozemky mohou být nadále obhospodařovány stejnou zemědělskou společností, může na nich být pěstována stejná plodina a jejich vlastníci mohou dostávat stejnou výši pachtovného za hektar."
+      },
+      {
+        "type": "paragraph",
+        "text": "Při pohledu na pozemky v terénu tak nemusí být patrný žádný rozdíl. Z pohledu jejich tržní hodnoty však již může jít o zcela odlišné nemovitosti."
+      },
+      {
+        "type": "heading",
+        "text": "Co lze na pozemku skutečně postavit?"
+      },
+      {
+        "type": "paragraph",
+        "text": "V územních plánech se můžeme setkat s označením ploch, jako jsou bydlení individuální, bydlení venkovské, bydlení všeobecné nebo plochy smíšené obytné."
+      },
+      {
+        "type": "paragraph",
+        "text": "Vedle grafické části obsahuje územní plán také textovou část, ve které jsou uvedeny konkrétní podmínky využití jednotlivých ploch. Můžeme zde zjistit, jaké stavby je možné na pozemku realizovat, jaká je jejich maximální výška, přípustná zastavěnost pozemku nebo další podmínky výstavby."
+      },
+      {
+        "type": "figure",
+        "imageIndex": 2,
+        "caption": "Obrázek č. 3 – Ukázka regulativů ploch bydlení individuálního (BI)",
+        "source": "Zdroj: [Územní plán Všenory, textová část](https://www.vsenory.cz/evt_file.php?file=2245&original=UP_Vsenory_2022_textova_cast.pdf)."
+      },
+      {
+        "type": "paragraph",
+        "text": "Zařazení do zastavitelné plochy je jedním z předpokladů výstavby. Před stavbou rodinného domu je třeba ověřit konkrétní regulativy, přístup k pozemku a podmínky pro povolení záměru."
+      },
+      {
+        "type": "heading",
+        "text": "Jak se změní hodnota pozemků?"
+      },
+      {
+        "type": "paragraph",
+        "text": "Nejvýraznější rozdíl v našem modelovém příkladu může nastat mezi pozemky A a B. Přestože oba pozemky bezprostředně sousedí a původně měly stejné využití, jejich hodnota může být po změně územního plánu několikanásobně odlišná."
+      },
+      {
+        "type": "paragraph",
+        "text": "Obdobná situace může nastat u pozemků C a D, kde se nově otevírá možnost komerčního využití."
+      },
+      {
+        "type": "paragraph",
+        "text": "Specifickým případem je pozemek E, který byl zahrnut do koridoru dopravní infrastruktury pro budoucí silniční obchvat. Jeho hodnota může být ovlivněna připravovaným stavebním záměrem a podmínkami případného výkupu. Samotné vymezení koridoru automaticky nezaručuje zvýšení hodnoty pozemku."
+      },
+      {
+        "type": "paragraph",
+        "text": "V souvislosti s realizací dopravní infrastruktury může za zákonem stanovených podmínek dojít také k vyvlastnění pozemku, mimo jiné s využitím postupů podle tzv. liniového zákona. Této problematice se budu podrobněji věnovat v samostatném článku."
+      },
+      {
+        "type": "heading",
+        "text": "Zasíťování pozemku a jeho vliv na hodnotu"
+      },
+      {
+        "type": "paragraph",
+        "text": "Dalším významným faktorem při oceňování pozemků určených pro bydlení je jejich připravenost k výstavbě."
+      },
+      {
+        "type": "paragraph",
+        "text": "Je potřeba rozlišovat mezi pozemkem, který je pouze vymezen územním plánem jako zastavitelný, a pozemkem, který má zajištěný přístup, dostupné inženýrské sítě a splňuje další podmínky pro realizaci výstavby."
+      },
+      {
+        "type": "paragraph",
+        "text": "Zasíťováním pozemku se zpravidla rozumí zajištění napojení na elektrickou energii, vodovod, kanalizaci, případně plynovod."
+      },
+      {
+        "type": "paragraph",
+        "text": "Pro představu si můžeme uvést následující modelový příklad pozemku o výměře 1 000 m²."
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Stav pozemku",
+          "Cena za m²",
+          "Celková hodnota"
+        ],
+        "rows": [
+          [
+            "Zemědělská půda",
+            "40 Kč",
+            "40 000 Kč"
+          ],
+          [
+            "Pozemek v zastavitelné ploše bez sítí",
+            "600 Kč",
+            "600 000 Kč"
+          ],
+          [
+            "Zasíťovaný stavební pozemek připravený k výstavbě",
+            "2 000 Kč",
+            "2 000 000 Kč"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "V našem modelovém příkladu se tedy hodnota pozemku samotnou změnou územního plánu zvýšila patnáctinásobně. Po zasíťování a zajištění dalších podmínek výstavby dosáhla padesátinásobku původní hodnoty zemědělské půdy."
+      },
+      {
+        "type": "paragraph",
+        "text": "Uvedené ceny jsou pouze ilustrativní. Skutečná hodnota závisí především na lokalitě, velikosti a tvaru pozemku, dopravní dostupnosti, technické infrastruktuře, podmínkách výstavby a aktuální situaci na realitním trhu."
+      },
+      {
+        "type": "paragraph",
+        "text": "Výrazně odlišné hodnoty mohou být například v menší venkovské obci, v okolí okresního či krajského města nebo v bezprostřední blízkosti Prahy."
+      },
+      {
+        "type": "heading",
+        "text": "Co mohu dělat jako vlastník pozemku B?"
+      },
+      {
+        "type": "paragraph",
+        "text": "Pokud váš pozemek bezprostředně navazuje na nově vymezenou zastavitelnou plochu, ale nebyl do ní zahrnut, můžete se informovat na příslušném obecním úřadě o možnostech jeho budoucího využití."
+      },
+      {
+        "type": "paragraph",
+        "text": "Vlastník pozemku může podat podnět na změnu územního plánu. Jeho podání však automaticky neznamená, že obec požadavku vyhoví."
+      },
+      {
+        "type": "paragraph",
+        "text": "Pokud obec již připravuje změnu územního plánu, například v souvislosti s výstavbou obchvatu nebo rozšířením zastavitelných ploch, může být vhodné se informovat o možnosti zahrnutí vlastního pozemku do připravované změny."
+      },
+      {
+        "type": "paragraph",
+        "text": "Každá změna územního plánu je individuální a závisí mimo jiné na koncepci rozvoje obce, kapacitě technické infrastruktury, ochraně zemědělského půdního fondu a dalších veřejných zájmech."
+      },
+      {
+        "type": "heading",
+        "text": "Závěrem"
+      },
+      {
+        "type": "paragraph",
+        "text": "Územní plán představuje jeden z nejdůležitějších podkladů při oceňování pozemků. Pouhé nahlédnutí do katastru nemovitostí nemusí být pro správné stanovení jejich hodnoty dostačující."
+      },
+      {
+        "type": "paragraph",
+        "text": "Jak ukazuje náš modelový příklad, dva bezprostředně sousedící pozemky mohou mít stejný druh pozemku evidovaný v katastru nemovitostí, stejné zemědělské využití i stejnou výši pachtovného, přesto může být jejich tržní hodnota zásadně odlišná."
+      },
+      {
+        "type": "paragraph",
+        "text": "Pokud vlastníte nebo jste zdědili pozemek a nejste si jisti jeho skutečnou tržní hodnotou, je vhodné nejprve prověřit jeho využití podle platného územního plánu."
+      },
+      {
+        "type": "paragraph",
+        "text": "Potřebujete odhad tržní hodnoty svého pozemku? Neváhejte mě kontaktovat."
+      },
+      {
+        "type": "heading",
+        "text": "Související podklady"
+      },
+      {
+        "type": "list",
+        "items": [
+          "[Nahlížení do katastru nemovitostí (ČÚZK)](https://nahlizenidokn.cuzk.gov.cz/)",
+          "[Postup při zahájení pořizování změny územního plánu (MMR)](https://mmr.gov.cz/cs/ministerstvo/stavebni-pravo/stanoviska-a-metodiky/uzemni-planovani/9-zakon-c-283-2021-sb/2-uzemne-planovaci-dokumentace-a-jejich-zmeny/postup-zahajeni-porizovani-zmeny-uzemniho-planu)",
+          "[Liniový zákon (e-Sbírka)](https://e-sbirka.gov.cz/sb/2009/416)"
+        ]
+      }
+    ],
+    "category": "personal",
+    "cardImage": {
+      "src": "/images/clanky/uzemni-plan-po.webp",
+      "width": 1536,
+      "height": 1024,
+      "alt": {
+        "cs": "Modelový plán po změně. A je v ploše pro bydlení, C ve výrobě a skladování a E v koridoru obchvatu.",
+        "en": "Model plan after the change. A is designated for housing, C for industry and storage, and E lies in the bypass corridor.",
+        "de": "Modellplan nach der Änderung. A liegt in der Wohnbaufläche, C in der Fläche für Produktion und Lagerung und E im Korridor der Umgehungsstraße."
+      }
+    }
+  },
   {
     "slug": "odhad-nemovitosti-pro-dedicke-rizeni",
     "title": "Potřebuji odhad nemovitosti pro dědické řízení. Jak postupovat?",
@@ -1092,6 +1341,10 @@ export const articlePath = (article: Article) => `/clanky/${article.slug}`
 export const articleCategory = (article: Article) => articleCategories.find(c => c.id === article.category)!
 export function relatedArticles(article: Article) {
  const others = articles.filter(a => a.slug !== article.slug)
+ if (article.slug === 'uzemni-plan-hodnota-pozemku') {
+  return ['odhad-pozemku-pro-dedicke-rizeni', 'jak-zjistit-hodnotu-nemovitosti', 'odhad-ceny-nemovitosti-pred-koupi']
+   .flatMap(slug => others.filter(item => item.slug === slug))
+ }
  const order: Record<ArticleCategory, ArticleCategory[]> = {
   inheritance: ['inheritance', 'settlement', 'personal', 'sale'],
   settlement: ['settlement', 'personal', 'inheritance', 'sale'],

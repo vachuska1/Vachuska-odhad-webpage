@@ -1,5 +1,6 @@
 // Czech paths are stable identifiers; foreign paths are shared by routing and language switching.
 export const articleRoutes: Record<string, [string, string]> = {
+ '/clanky/uzemni-plan-hodnota-pozemku': ['articles/zoning-plan-land-value', 'artikel/flaechennutzungsplanung-grundstueckswert'],
  '/clanky': ['articles', 'artikel'],
  '/clanky/odhad-nemovitosti-pro-dedicke-rizeni': ['articles/property-valuation-inheritance', 'artikel/immobilienbewertung-nachlass'],
  '/clanky/kolik-stoji-odhad-pro-dedicke-rizeni': ['articles/inheritance-valuation-cost', 'artikel/kosten-nachlassbewertung'],

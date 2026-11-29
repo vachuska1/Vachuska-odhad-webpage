@@ -863,5 +863,209 @@
           "text": "Die Informationen entsprechen dem geprüften Rechtsstand von November 2026. Der Artikel dient der Information und ersetzt keine individuelle steuerliche oder rechtliche Beratung."
         }
       ]
-    }
+    },
+  "uzemni-plan-hodnota-pozemku": {
+    "title": "Wie beeinflusst der kommunale Flächennutzungsplan den Grundstückswert?",
+    "seoTitle": "Flächennutzungsplanung und Grundstückswert | Ing. Aleš Vachuška",
+    "description": "Wie beeinflusst der kommunale Flächennutzungsplan in Tschechien den Grundstückswert? Ein Beispiel für Ackerland, Bauflächen und erschlossene Grundstücke.",
+    "cardDescription": "Wie Flächennutzungsplanung, Zufahrt und Anschlüsse den Grundstückswert beeinflussen.",
+    "intro": "Der kommunale Flächennutzungsplan legt fest, wie das Gemeindegebiet räumlich gegliedert ist, welche Nutzungen zulässig sind und wie sich die Gemeinde entwickeln soll.\n\nVielleicht besitzen Sie landwirtschaftliche Flächen oder haben solche Flächen geerbt, die ein neuer Plan für andere Nutzungen vorsieht. Dazu zählen etwa Flächen für Produktion und Lagerung, ein Korridor für eine Umgehungsstraße oder neue Wohnbauflächen.\n\nWie kann sich eine solche Änderung auf den heutigen Grundstückswert auswirken?",
+    "blocks": [
+      {
+        "type": "heading",
+        "text": "Modellbeispiel für eine Planänderung"
+      },
+      {
+        "type": "paragraph",
+        "text": "Wir betrachten sechs Grundstücke von A bis F mit jeweils unterschiedlichen Eigentümern. Anfangs liegen alle in landwirtschaftlich genutzten Flächen und werden von demselben Betrieb auf Grundlage eines Pachtvertrags bewirtschaftet."
+      },
+      {
+        "type": "figure",
+        "imageIndex": 0,
+        "caption": "Abbildung 1 – Vor der Änderung des Flächennutzungsplans",
+        "source": "Quelle: eigene Darstellung."
+      },
+      {
+        "type": "paragraph",
+        "text": "Die Gemeinde weist neue Flächen für Wohnen, Produktion und Lagerung sowie einen Korridor für eine künftige Umgehungsstraße aus."
+      },
+      {
+        "type": "figure",
+        "imageIndex": 1,
+        "caption": "Abbildung 2 – Nach der Änderung des Flächennutzungsplans",
+        "source": "Quelle: eigene Darstellung."
+      },
+      {
+        "type": "paragraph",
+        "text": "Die Grundstücke jedes Paars grenzen direkt aneinander. Ihre künftigen Nutzungsmöglichkeiten unterscheiden sich nun deutlich."
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Grundstück A** gehört zur neuen Wohnbaufläche. Grundstück B bleibt landwirtschaftliche Fläche.",
+          "**Grundstück C** liegt in einer Fläche für Produktion und Lagerung. Grundstück D bleibt landwirtschaftliche Fläche.",
+          "**Grundstück E** liegt im Verkehrskorridor für die künftige Umgehungsstraße. Grundstück F bleibt landwirtschaftliche Fläche."
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Vor Ort kann derselbe Betrieb die Flächen weiterhin bewirtschaften, dieselbe Frucht anbauen und den Eigentümern je Hektar dieselbe Pacht zahlen."
+      },
+      {
+        "type": "paragraph",
+        "text": "Dennoch können sich die Verkehrswerte erheblich unterscheiden."
+      },
+      {
+        "type": "heading",
+        "text": "Was darf auf dem Grundstück tatsächlich gebaut werden?"
+      },
+      {
+        "type": "paragraph",
+        "text": "Flächennutzungspläne können beispielsweise Gebiete für Einfamilienhäuser, ländliche Wohngebiete, allgemeine Wohngebiete oder gemischte Wohngebiete unterscheiden."
+      },
+      {
+        "type": "paragraph",
+        "text": "Neben den Karten enthält der Textteil die konkreten Vorgaben für jede Fläche. Er nennt zum Beispiel zulässige Gebäudearten, die maximale Gebäudehöhe und den Anteil des Grundstücks, der überbaut werden darf."
+      },
+      {
+        "type": "figure",
+        "imageIndex": 2,
+        "caption": "Abbildung 3 – Beispiel für Vorgaben in einem Gebiet für Einfamilienhäuser (BI)",
+        "source": "Quelle: [Flächennutzungsplan Všenory, Textteil](https://www.vsenory.cz/evt_file.php?file=2245&original=UP_Vsenory_2022_textova_cast.pdf)."
+      },
+      {
+        "type": "paragraph",
+        "text": "Die Ausweisung als Wohnbaufläche ist ein Kriterium für die Bebaubarkeit. Prüfen Sie auch die konkreten Vorgaben, die Zufahrt und die Voraussetzungen für die Genehmigung."
+      },
+      {
+        "type": "heading",
+        "text": "Wie kann sich der Grundstückswert verändern?"
+      },
+      {
+        "type": "paragraph",
+        "text": "Zwischen den Grundstücken A und B kann der Unterschied besonders groß sein. Beide grenzen aneinander und hatten ursprünglich dieselbe Nutzung. Nach der Planänderung kann eines ein Mehrfaches des anderen wert sein."
+      },
+      {
+        "type": "paragraph",
+        "text": "Ähnliches gilt für C und D, weil sich für Grundstück C eine gewerbliche Nutzung eröffnet."
+      },
+      {
+        "type": "paragraph",
+        "text": "Grundstück E ist ein Sonderfall. Das geplante Straßenbauvorhaben und die Bedingungen eines möglichen Ankaufs können den Wert beeinflussen. Die Ausweisung des Korridors allein garantiert keine Wertsteigerung."
+      },
+      {
+        "type": "paragraph",
+        "text": "Bei der Umsetzung des Straßenbauvorhabens kann unter den gesetzlichen Voraussetzungen in Tschechien eine Enteignung erfolgen. Dabei kommen unter anderem Verfahren nach dem Gesetz über lineare Infrastruktur in Betracht. Darauf gehe ich in einem eigenen Artikel ein."
+      },
+      {
+        "type": "heading",
+        "text": "Wie sich Versorgungsanschlüsse auf den Wert auswirken"
+      },
+      {
+        "type": "paragraph",
+        "text": "Bei Wohnbaugrundstücken hängt der Wert auch davon ab, wie weit die Fläche für die Bebauung vorbereitet ist."
+      },
+      {
+        "type": "paragraph",
+        "text": "Für eine ausgewiesene Baufläche können noch eine gesicherte Zufahrt, Versorgungsanschlüsse und weitere Voraussetzungen fehlen."
+      },
+      {
+        "type": "paragraph",
+        "text": "Zur Erschließung durch Leitungen gehören in der Regel Strom, Wasser, Abwasser und gegebenenfalls Gas."
+      },
+      {
+        "type": "paragraph",
+        "text": "Das folgende Rechenbeispiel geht von einem Grundstück mit 1.000 m² aus."
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Zustand des Grundstücks",
+          "Preis je m²",
+          "Gesamtwert"
+        ],
+        "rows": [
+          [
+            "Landwirtschaftliche Fläche",
+            "40 CZK",
+            "40.000 CZK"
+          ],
+          [
+            "Baufläche ohne Versorgungsanschlüsse",
+            "600 CZK",
+            "600.000 CZK"
+          ],
+          [
+            "Erschlossenes, baureifes Grundstück",
+            "2.000 CZK",
+            "2.000.000 CZK"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Im Beispiel steigt der Wert durch die Ausweisung auf das 15-Fache. Sobald die Versorgungsanschlüsse und die übrigen Voraussetzungen für den Bau gesichert sind, erreicht der Wert das 50-Fache des ursprünglichen Werts der landwirtschaftlichen Fläche."
+      },
+      {
+        "type": "paragraph",
+        "text": "Die Zahlen dienen der Veranschaulichung. Der tatsächliche Wert hängt von Lage, Größe und Zuschnitt des Grundstücks, Verkehrsanbindung, Versorgungsinfrastruktur, Bauvorgaben und Immobilienmarkt ab."
+      },
+      {
+        "type": "paragraph",
+        "text": "Zwischen einem kleinen Dorf, dem Umland einer größeren Stadt und der unmittelbaren Umgebung Prags sind erhebliche Unterschiede möglich."
+      },
+      {
+        "type": "heading",
+        "text": "Was kann ich als Eigentümer von Grundstück B tun?"
+      },
+      {
+        "type": "paragraph",
+        "text": "Grenzt Ihr Grundstück an eine neu ausgewiesene Baufläche und liegt außerhalb dieser Fläche, können Sie sich bei der Gemeindeverwaltung über künftige Nutzungen erkundigen."
+      },
+      {
+        "type": "paragraph",
+        "text": "Als Eigentümer können Sie eine Änderung des Plans anregen. Die Gemeinde entscheidet, ob sie das Verfahren einleitet."
+      },
+      {
+        "type": "paragraph",
+        "text": "Bereitet sie bereits eine Änderung vor, etwa für eine Umgehungsstraße oder zusätzliche Bauflächen, können Sie sich erkundigen, ob Ihr Grundstück dabei berücksichtigt werden kann."
+      },
+      {
+        "type": "paragraph",
+        "text": "Jede Änderung hängt unter anderem von der Entwicklungsstrategie der Gemeinde, den Kapazitäten der Infrastruktur, dem Schutz landwirtschaftlicher Flächen und weiteren öffentlichen Interessen ab."
+      },
+      {
+        "type": "heading",
+        "text": "Was Sie bei der Bewertung prüfen sollten"
+      },
+      {
+        "type": "paragraph",
+        "text": "Der Flächennutzungsplan gehört zu den wichtigsten Grundlagen der Grundstücksbewertung. Prüfen Sie ihn zusammen mit dem Liegenschaftskataster."
+      },
+      {
+        "type": "paragraph",
+        "text": "Zwei benachbarte Grundstücke können dieselbe eingetragene Nutzungsart, dieselbe landwirtschaftliche Nutzung und dieselbe Pacht haben. Ihre Verkehrswerte können trotzdem erheblich voneinander abweichen."
+      },
+      {
+        "type": "paragraph",
+        "text": "Wenn Sie ein Grundstück besitzen oder geerbt haben und seinen Verkehrswert ermitteln möchten, prüfen Sie zuerst die Nutzungsfestlegung im geltenden Plan."
+      },
+      {
+        "type": "paragraph",
+        "text": "Wenn Sie eine Grundstücksbewertung benötigen, kontaktieren Sie mich gerne."
+      },
+      {
+        "type": "heading",
+        "text": "Quellen und weiterführende Informationen"
+      },
+      {
+        "type": "list",
+        "items": [
+          "[Tschechisches Liegenschaftskataster (ČÚZK)](https://nahlizenidokn.cuzk.gov.cz/)",
+          "[Einleitung einer Änderung des Flächennutzungsplans (MMR)](https://mmr.gov.cz/cs/ministerstvo/stavebni-pravo/stanoviska-a-metodiky/uzemni-planovani/9-zakon-c-283-2021-sb/2-uzemne-planovaci-dokumentace-a-jejich-zmeny/postup-zahajeni-porizovani-zmeny-uzemniho-planu)",
+          "[Tschechisches Gesetz über lineare Infrastruktur (e-Sbírka)](https://e-sbirka.gov.cz/sb/2009/416)"
+        ]
+      }
+    ]
+  }
 }

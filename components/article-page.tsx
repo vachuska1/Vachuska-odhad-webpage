@@ -23,11 +23,12 @@ function inlineText(text: string) {
 export function articleMetadata(article: Article, locale: Locale = 'cs') {
  const a = localizedArticle(article, locale)
  const metadata = pageMetadata(a.seoTitle, a.description, articlePath(a), locale)
- const image = a.image && {
-  url: absoluteUrl(a.image.src),
-  width: a.image.width,
-  height: a.image.height,
-  alt: a.image.alt[locale],
+ const cover = a.image ?? a.cardImage
+ const image = cover && {
+  url: absoluteUrl(cover.src),
+  width: cover.width,
+  height: cover.height,
+  alt: cover.alt[locale],
  }
  return {
   ...metadata,
@@ -52,7 +53,7 @@ export function ArticlePage({ article, locale = 'cs' }: { article: Article; loca
  const category = articleCategory(a)
  const bodyImage = a.bodyImage
  // Initial publication date; update modification dates only with substantive changes.
- const schema = {'@context':'https://schema.org','@type':'Article',headline:a.title,description:a.description,datePublished:a.publishedAt,dateModified:a.publishedAt,image:absoluteUrl(a.image?.src ?? '/profilfoto.png'),url:absoluteUrl(href(articlePath(a))),inLanguage:locale,mainEntityOfPage:absoluteUrl(href(articlePath(a))),author:{'@type':'Person',name:'Ing. Aleš Vachuška',url:absoluteUrl('/')},publisher:{'@type':'Person',name:'Ing. Aleš Vachuška',url:absoluteUrl('/')}}
+ const schema = {'@context':'https://schema.org','@type':'Article',headline:a.title,description:a.description,datePublished:a.publishedAt,dateModified:a.publishedAt,image:absoluteUrl(a.image?.src ?? a.cardImage?.src ?? '/profilfoto.png'),url:absoluteUrl(href(articlePath(a))),inLanguage:locale,mainEntityOfPage:absoluteUrl(href(articlePath(a))),author:{'@type':'Person',name:'Ing. Aleš Vachuška',url:absoluteUrl('/')},publisher:{'@type':'Person',name:'Ing. Aleš Vachuška',url:absoluteUrl('/')}}
  return <main id="main-content" className="shell"><Link className="back-link" href={href("/clanky")}>{t("← Všechny články")}</Link><article><header className="landing-hero"><h1>{a.title}</h1>
  {a.image && <Image
   className="article-image article-image-hero"
@@ -65,6 +66,25 @@ export function ArticlePage({ article, locale = 'cs' }: { article: Article; loca
  />}
  {a.intro.split('\n\n').map((paragraph, index) => <p key={index}>{inlineText(paragraph)}</p>)}<ContactActions /></header><div className="article-body">{a.blocks.map((block, index) => {
   if (block.type === 'list') return <ul key={index}>{block.items.map(item => <li key={item}>{inlineText(item)}</li>)}</ul>
+  if (block.type === 'figure') {
+   const image = a.figures?.[block.imageIndex]
+   if (!image) return null
+   return <figure key={index} className="article-figure">
+    <a href={image.src}>
+     <Image className="article-image article-image-inline" src={image.src} width={image.width} height={image.height} alt={image.alt[locale]} sizes="(max-width: 844px) 100vw, 780px" />
+    </a>
+    <figcaption><strong>{block.caption}</strong><br />{inlineText(block.source)}</figcaption>
+   </figure>
+  }
+  if (block.type === 'table') return <div key={index} className="overflow-x-auto">
+   <table className="w-full text-left">
+    <thead><tr>{block.headers.map(header => <th key={header} scope="col" className="p-2">{header}</th>)}</tr></thead>
+    <tbody>{block.rows.map(([label, ...values]) => <tr key={label} className="border-t">
+     <th scope="row" className="p-2 font-normal">{label}</th>
+     {values.map((value, column) => <td key={column} className="whitespace-nowrap p-2">{value}</td>)}
+    </tr>)}</tbody>
+   </table>
+  </div>
   if (block.type === 'heading') {
    const original = article.blocks[index]
    return <Fragment key={index}>

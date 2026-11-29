@@ -863,5 +863,209 @@
           "text": "The information reflects the legal position reviewed as of November 2026. This article is for information only and does not replace individual tax or legal advice."
         }
       ]
-    }
+    },
+  "uzemni-plan-hodnota-pozemku": {
+    "title": "The municipal land-use plan and its effect on land value",
+    "seoTitle": "Land-use planning and land value | Ing. Aleš Vachuška",
+    "description": "How can a Czech municipal land-use plan affect land value? Compare farmland, land designated for development and a serviced building plot.",
+    "cardDescription": "How land-use planning, road access and utilities affect land value.",
+    "intro": "A municipal land-use plan sets out how a municipality is organised, how land may be used and how the area should develop.\n\nYou may own or have inherited farmland that a new plan designates for a different use. Examples include areas for industry and storage, a corridor for a road bypass and new residential development areas.\n\nHow might such a change affect what the land is worth today?",
+    "blocks": [
+      {
+        "type": "heading",
+        "text": "An example of a land-use plan change"
+      },
+      {
+        "type": "paragraph",
+        "text": "Consider six plots labelled A to F, each with a different owner. All are initially in agricultural areas, farmed by the same company under an agricultural lease."
+      },
+      {
+        "type": "figure",
+        "imageIndex": 0,
+        "caption": "Figure 1 – Before the land-use plan change",
+        "source": "Source: author’s illustration."
+      },
+      {
+        "type": "paragraph",
+        "text": "The municipality sets aside new areas for housing, industry and storage, and a corridor for a future road bypass."
+      },
+      {
+        "type": "figure",
+        "imageIndex": 1,
+        "caption": "Figure 2 – After the land-use plan change",
+        "source": "Source: author’s illustration."
+      },
+      {
+        "type": "paragraph",
+        "text": "Although the plots in each pair share a boundary, their potential future uses now differ considerably."
+      },
+      {
+        "type": "list",
+        "items": [
+          "**Plot A** is designated for residential development. Plot B remains agricultural land.",
+          "**Plot C** is designated for industry and storage. Plot D remains agricultural land.",
+          "**Plot E** falls within the transport infrastructure corridor for the future bypass. Plot F remains agricultural land."
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "On the ground, the same company may continue farming the plots, growing the same crop and paying the owners the same rent per hectare."
+      },
+      {
+        "type": "paragraph",
+        "text": "Yet the plots may have very different market values."
+      },
+      {
+        "type": "heading",
+        "text": "What can actually be built on a plot?"
+      },
+      {
+        "type": "paragraph",
+        "text": "A land-use plan may distinguish areas for single-family housing, rural housing, general residential use and mixed residential use."
+      },
+      {
+        "type": "paragraph",
+        "text": "Alongside the maps, the written part sets out the rules for each area, including the types of buildings allowed, maximum building heights and permitted site coverage."
+      },
+      {
+        "type": "figure",
+        "imageIndex": 2,
+        "caption": "Figure 3 – Example of rules for single-family housing (BI)",
+        "source": "Source: [Všenory land-use plan, written part](https://www.vsenory.cz/evt_file.php?file=2245&original=UP_Vsenory_2022_textova_cast.pdf)."
+      },
+      {
+        "type": "paragraph",
+        "text": "A residential designation is one factor in deciding whether a house can be built. Check the detailed rules, access to the site and requirements for obtaining permission."
+      },
+      {
+        "type": "heading",
+        "text": "How might land values change?"
+      },
+      {
+        "type": "paragraph",
+        "text": "The difference between plots A and B can be particularly large. The plots are adjacent and had the same original use, yet after the change one may be worth several times as much as the other."
+      },
+      {
+        "type": "paragraph",
+        "text": "A similar difference can arise between plots C and D because plot C now has potential for commercial use."
+      },
+      {
+        "type": "paragraph",
+        "text": "Plot E is a special case. Its value may reflect the planned bypass and the terms of any future purchase. The corridor designation alone gives no guarantee that the land will increase in value."
+      },
+      {
+        "type": "paragraph",
+        "text": "If the road project goes ahead, land may be expropriated under the conditions set by Czech law, including procedures under the Linear Infrastructure Act. I will cover this topic in a separate article."
+      },
+      {
+        "type": "heading",
+        "text": "Utility connections and their effect on value"
+      },
+      {
+        "type": "paragraph",
+        "text": "A residential plot’s value also depends on how ready it is for construction."
+      },
+      {
+        "type": "paragraph",
+        "text": "A plot designated for development may still need access, utility connections and other arrangements before building can begin."
+      },
+      {
+        "type": "paragraph",
+        "text": "Utility connections generally include electricity, water, sewerage and, where applicable, gas."
+      },
+      {
+        "type": "paragraph",
+        "text": "Here is an illustrative example for a 1,000 m² plot."
+      },
+      {
+        "type": "table",
+        "headers": [
+          "Plot status",
+          "Price per m²",
+          "Total value"
+        ],
+        "rows": [
+          [
+            "Agricultural land",
+            "CZK 40",
+            "CZK 40,000"
+          ],
+          [
+            "Land designated for development without utility connections",
+            "CZK 600",
+            "CZK 600,000"
+          ],
+          [
+            "Serviced building plot ready for construction",
+            "CZK 2,000",
+            "CZK 2,000,000"
+          ]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "In this example, the designation raises the value to 15 times its original level. Once utilities and the other requirements for construction are in place, the value is 50 times the original agricultural value."
+      },
+      {
+        "type": "paragraph",
+        "text": "The figures are illustrative. Actual value depends on location, plot size and shape, transport access, utilities, development conditions and the property market."
+      },
+      {
+        "type": "paragraph",
+        "text": "Prices in a small village, near a regional town and on the outskirts of Prague can differ substantially."
+      },
+      {
+        "type": "heading",
+        "text": "What can I do as the owner of plot B?"
+      },
+      {
+        "type": "paragraph",
+        "text": "If your land borders a new development area and falls outside it, ask the municipal office about possible future uses."
+      },
+      {
+        "type": "paragraph",
+        "text": "A landowner can propose an amendment to the land-use plan. The municipality decides whether to proceed."
+      },
+      {
+        "type": "paragraph",
+        "text": "If an amendment is already being prepared, for example for a bypass or an extension of a development area, ask whether your plot could be considered."
+      },
+      {
+        "type": "paragraph",
+        "text": "Each proposal depends on the municipality’s development strategy, infrastructure capacity, farmland protection and other public interests."
+      },
+      {
+        "type": "heading",
+        "text": "What to check when valuing land"
+      },
+      {
+        "type": "paragraph",
+        "text": "The land-use plan is one of the most important sources for a land valuation. Check it alongside the land register."
+      },
+      {
+        "type": "paragraph",
+        "text": "Two neighbouring plots may have the same registered land type, the same agricultural use and the same rent, yet have very different market values."
+      },
+      {
+        "type": "paragraph",
+        "text": "If you own or have inherited land and are unsure of its market value, start by checking its designated use under the current plan."
+      },
+      {
+        "type": "paragraph",
+        "text": "If you need a land valuation, get in touch."
+      },
+      {
+        "type": "heading",
+        "text": "Sources and further reading"
+      },
+      {
+        "type": "list",
+        "items": [
+          "[Czech land register (ČÚZK)](https://nahlizenidokn.cuzk.gov.cz/)",
+          "[Starting an amendment to a municipal land-use plan (MMR)](https://mmr.gov.cz/cs/ministerstvo/stavebni-pravo/stanoviska-a-metodiky/uzemni-planovani/9-zakon-c-283-2021-sb/2-uzemne-planovaci-dokumentace-a-jejich-zmeny/postup-zahajeni-porizovani-zmeny-uzemniho-planu)",
+          "[Czech Linear Infrastructure Act (e-Sbírka)](https://e-sbirka.gov.cz/sb/2009/416)"
+        ]
+      }
+    ]
+  }
 }

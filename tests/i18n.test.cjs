@@ -58,8 +58,16 @@ test('all registered article translations preserve blocks, lists and emphasis', 
    for (let i=0;i<article.blocks.length;i++) {
     const original = article.blocks[i], block = translated.blocks[i]
     assert.equal(block.type, original.type)
-    const values = original.type === 'list' ? original.items : [original.text]
-    const translatedValues = block.type === 'list' ? block.items : [block.text]
+    const blockText = item => {
+     if (item.type === 'list') return item.items
+     if (item.type === 'figure') return [item.caption, item.source]
+     if (item.type === 'table') return [...item.headers, ...item.rows.flat()]
+     return [item.text]
+    }
+    if (block.type === 'figure') assert.equal(block.imageIndex, original.imageIndex)
+    if (block.type === 'table') assert.deepEqual(block.rows.map(row => row.length), Array.from(original.rows, row => row.length))
+    const values = blockText(original)
+    const translatedValues = blockText(block)
     assert.equal(translatedValues.length, values.length)
     values.forEach((value,index) => {
      assert.ok(translatedValues[index]?.trim())
