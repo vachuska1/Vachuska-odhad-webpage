@@ -276,13 +276,13 @@ export const articles: Article[] = [
     "category": "inheritance",
     publishedAt: "2026-10-06",
     image: {
-      "src": "/images/clanky/01_dedictvi_postup.webp",
-      "width": 1175,
-      "height": 500,
+      "src": "/images/clanky/nahled-dum-dedictvi.webp",
+      "width": 960,
+      "height": 540,
       "alt": {
-        "cs": "Rodinný dům, listina a lilie",
-        "en": "House, document and lilies",
-        "de": "Einfamilienhaus, Urkunde und Lilien"
+        "cs": "Pohled na fasádu rodinného domu s balkonem",
+        "en": "Exterior view of a house with a balcony",
+        "de": "Außenansicht eines Einfamilienhauses mit Balkon"
       }
     },
     "blocks": [
