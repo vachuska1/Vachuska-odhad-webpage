@@ -384,6 +384,16 @@ export const articles: Article[] = [
     "intro": "Ano, v řadě případů lze odhad pro dědické řízení zpracovat i bez osobní prohlídky nemovitosti. Záleží především na jejím charakteru a dostupných podkladech.",
     "category": "inheritance",
     publishedAt: "2026-10-12",
+    cardImage: {
+      "src": "/images/clanky/nahled-kuchyne.webp",
+      "width": 960,
+      "height": 540,
+      "alt": {
+        "cs": "Kuchyň s jídelním stolem, okny a kuchyňskou linkou",
+        "en": "Kitchen with a dining table, windows and fitted cabinets",
+        "de": "Küche mit Esstisch, Fenstern und Küchenzeile"
+      }
+    },
     image: {
       "src": "/images/clanky/03_dedictvi_bez_prohlidky.webp",
       "width": 1175,
@@ -458,6 +468,16 @@ export const articles: Article[] = [
     "intro": "Pro první domluvu stačí základní údaje o nemovitosti. Ostatní podklady si případně upřesníme.",
     "category": "inheritance",
     publishedAt: "2026-10-15",
+    cardImage: {
+      "src": "/images/clanky/nahled-vypis-katastr.webp",
+      "width": 960,
+      "height": 540,
+      "alt": {
+        "cs": "Anonymizovaný výřez výpisu z katastru nemovitostí",
+        "en": "Redacted excerpt from the Czech land register",
+        "de": "Anonymisierter Auszug aus dem tschechischen Liegenschaftskataster"
+      }
+    },
     image: {
       "src": "/images/clanky/04_dedictvi_podklady-orez.webp",
       "width": 1175,
@@ -734,6 +754,16 @@ export const articles: Article[] = [
     "intro": "Pokud nemovitost vlastní více osob a jeden ze spoluvlastníků chce ostatní vyplatit, je důležité nejprve stanovit její hodnotu.\n\nTypicky se jedná o rodinný dům, byt, rekreační nemovitost nebo pozemky ve spoluvlastnictví sourozenců či dalších příbuzných.",
     "category": "settlement",
     publishedAt: "2026-10-30",
+    cardImage: {
+      "src": "/images/clanky/nahled-vyplaceni-podilu.webp",
+      "width": 960,
+      "height": 540,
+      "alt": {
+        "cs": "Modelový příklad domu za čtyři miliony korun se dvěma podíly po dvou milionech",
+        "en": "Example of a house worth CZK 4 million with two shares worth CZK 2 million each",
+        "de": "Beispiel eines Hauses im Wert von 4 Millionen CZK mit zwei Anteilen zu je 2 Millionen CZK"
+      }
+    },
     image: {
       "src": "/images/clanky/09_spoluvlastnicky_podil-orez.webp",
       "width": 1175,
@@ -820,6 +850,16 @@ export const articles: Article[] = [
     "intro": "Při vypořádání společného majetku se často řeší více nemovitostí současně, například rodinný dům, byt, rekreační objekt nebo několik pozemků.\n\nPísemný odhad umožňuje stanovit hodnotu jednotlivých nemovitostí a poskytuje podklad pro jejich rozdělení mezi spoluvlastníky.",
     "category": "settlement",
     publishedAt: "2026-11-02",
+    cardImage: {
+      "src": "/images/clanky/nahled-rozdeleni-majetku.webp",
+      "width": 960,
+      "height": 540,
+      "alt": {
+        "cs": "Příklad rozdělení majetku, kdy jeden spoluvlastník získá dům a druhý pozemky",
+        "en": "Example of one co-owner receiving a house and the other receiving land",
+        "de": "Beispiel einer Aufteilung, bei der ein Miteigentümer das Haus und der andere die Grundstücke erhält"
+      }
+    },
     image: {
       "src": "/images/clanky/10_rozdeleni_nemovitosti-orez.webp",
       "width": 1175,
@@ -924,6 +964,16 @@ export const articles: Article[] = [
     "intro": "Při koupi rodinného domu, bytu nebo pozemku nemusí být jednoduché posoudit, zda požadovaná cena odpovídá jeho skutečné hodnotě.",
     "category": "sale",
     publishedAt: "2026-11-08",
+    cardImage: {
+      "src": "/images/clanky/nahled-stav-schody.webp",
+      "width": 960,
+      "height": 540,
+      "alt": {
+        "cs": "Detail poškozené omítky na stěně u schodiště",
+        "en": "Close-up of damaged plaster on a stairway wall",
+        "de": "Detail von beschädigtem Putz an einer Treppenwand"
+      }
+    },
     image: {
       "src": "/images/clanky/12_koupe_predrazena_nemovitost-orez.webp",
       "width": 1175,
@@ -974,6 +1024,16 @@ export const articles: Article[] = [
     "intro": "Nemovitost nemusíte hned prodávat, abyste potřebovali znát její hodnotu. Odhad může posloužit například při rozdělování majetku mezi děti nebo další členy rodiny ještě za vašeho života, při rodinných dohodách, rozhodování o investicích nebo jednoduše pro vlastní přehled.",
     "category": "personal",
     publishedAt: "2026-11-11",
+    cardImage: {
+      "src": "/images/clanky/nahled-porovnani-cen.webp",
+      "width": 960,
+      "height": 540,
+      "alt": {
+        "cs": "Tabulka s pěti srovnávacími případy a výslednou obvyklou cenou 6,2 milionu korun",
+        "en": "Table summarising five comparable sales and a resulting market value of CZK 6.2 million",
+        "de": "Tabelle mit fünf Vergleichsfällen und einem ermittelten Verkehrswert von 6,2 Millionen CZK"
+      }
+    },
     image: {
       "src": "/images/clanky/13_soucasna_hodnota.webp",
       "width": 1175,
