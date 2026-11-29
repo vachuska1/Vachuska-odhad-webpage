@@ -553,13 +553,13 @@ export const articles: Article[] = [
     "category": "inheritance",
     publishedAt: "2026-10-21",
     image: {
-      "src": "/images/clanky/06_dedictvi_pozemky-orez.webp",
-      "width": 1175,
-      "height": 425,
+      "src": "/images/clanky/nahled-ortofotomapa.webp",
+      "width": 1200,
+      "height": 675,
       "alt": {
-        "cs": "Pole a louky se stromy v krajině",
-        "en": "Fields and meadows dotted with trees",
-        "de": "Felder und Wiesen mit Bäumen"
+        "cs": "Ortofotomapa s hranicemi parcel, stavbami a silnicí",
+        "en": "Aerial map showing parcel boundaries, buildings and a road",
+        "de": "Luftbildkarte mit Grundstücksgrenzen, Gebäuden und einer Straße"
       }
     },
     "blocks": [
