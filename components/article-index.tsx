@@ -17,7 +17,7 @@ export function ArticleIndex({ locale = "cs" }: { locale?: Locale }) {
     return (
      <section key={category.id} aria-labelledby={`category-${category.id}`}>
       <h2 className="related-heading" id={`category-${category.id}`}>{t(category.title)}</h2>
-      <ArticleCards startBlue={category.id === "settlement" || category.id === "personal"} items={items} headingLevel={3} locale={locale} />
+      <ArticleCards startBlue={category.id === "settlement" || category.id === "other"} items={items} headingLevel={3} locale={locale} />
      </section>
     )
    })}

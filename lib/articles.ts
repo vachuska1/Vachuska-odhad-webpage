@@ -6,6 +6,7 @@ export const articleCategories = [
  { id: 'sale', title: 'Koupě a prodej nemovitosti', servicePath: '/odhad-pro-vlastni-potrebu', serviceLabel: 'Ocenění pro vlastní potřebu', enquiryType: 'Pro vlastní potřebu' },
  { id: 'personal', title: 'Ocenění pro vlastní potřebu', servicePath: '/odhad-pro-vlastni-potrebu', serviceLabel: 'Ocenění pro vlastní potřebu', enquiryType: 'Pro vlastní potřebu' },
  { id: 'tax', title: 'Daně a nemovitosti', servicePath: '/odhad-pro-vlastni-potrebu', serviceLabel: 'Ocenění pro vlastní potřebu', enquiryType: 'Pro vlastní potřebu' },
+ { id: 'other', title: 'Ostatní', servicePath: '/odhad-pro-vlastni-potrebu', serviceLabel: 'Ocenění pro vlastní potřebu', enquiryType: 'Pro vlastní potřebu' },
 ] as const
 export type ArticleCategory = typeof articleCategories[number]['id']
 export type ArticleBlock = { type: 'heading' | 'subheading' | 'paragraph'; text: string; id?: string } | { type: 'list'; items: string[] } | { type: 'figure'; imageIndex: number; caption: string; source: string; disclosure?: string } | { type: 'table'; headers: string[]; rows: string[][] }
@@ -255,7 +256,7 @@ export const articles: Article[] = [
         ]
       }
     ],
-    "category": "personal",
+    "category": "other",
     "cardImage": {
       "src": "/images/clanky/uzemni-plan-nahled.webp",
       "width": 736,
@@ -1351,6 +1352,7 @@ export function relatedArticles(article: Article) {
   sale: ['sale', 'personal', 'settlement', 'inheritance'],
   personal: ['personal', 'sale', 'settlement', 'inheritance'],
   tax: ['tax', 'sale', 'inheritance', 'personal'],
+  other: ['other', 'personal', 'sale', 'inheritance'],
  }
  return order[article.category].flatMap(category => others.filter(a => a.category === category)).slice(0, 3)
 }
