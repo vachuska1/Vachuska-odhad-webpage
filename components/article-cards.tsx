@@ -16,7 +16,7 @@ export function ArticleCards({ items, headingLevel = 2, locale = "cs", startBlue
  return <div className="article-cards">{items.map((article, index) => {
   const Icon = categoryIcons[article.category]
   const image = article.cardImage ?? article.image
-  return <article className={`article-card${article.category === 'personal' || index % 2 === (startBlue ? 0 : 1) ? ' article-card-blue' : ''}`} key={article.slug}><Link className="article-card-link" href={localePath(articlePath(article), locale)}>
+  return <article className={`article-card${index % 2 === (startBlue ? 0 : 1) ? ' article-card-blue' : ''}`} key={article.slug}><Link className="article-card-link" href={localePath(articlePath(article), locale)}>
    {image ? <Image
     className="article-image"
     src={image.src}

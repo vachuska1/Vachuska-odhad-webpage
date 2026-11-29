@@ -930,12 +930,13 @@
       {
         "type": "figure",
         "imageIndex": 2,
+        "disclosure": "Show the example rules from Všenory",
         "caption": "Figure 3 – Example of rules for single-family housing (BI)",
         "source": "Source: [Všenory land-use plan, written part](https://www.vsenory.cz/evt_file.php?file=2245&original=UP_Vsenory_2022_textova_cast.pdf)."
       },
       {
         "type": "paragraph",
-        "text": "A residential designation is one factor in deciding whether a house can be built. Check the detailed rules, access to the site and requirements for obtaining permission."
+        "text": "For example, the cited Všenory plan limits single-family homes in BI development areas to two above-ground storeys and an attic, with a height limit of 12 m. A residential designation is one factor in deciding whether a house can be built. Check the detailed rules, access to the site and requirements for obtaining permission."
       },
       {
         "type": "heading",

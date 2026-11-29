@@ -9,6 +9,8 @@ import { jsonLd } from '@/lib/structured-data'
 import { ContactActions } from '@/components/page-elements'
 import { EnquirySection } from '@/components/enquiry-section'
 import { ArticleCards } from '@/components/article-cards'
+const publicationLabels = { cs: 'Publikováno', en: 'Published', de: 'Veröffentlicht am' }
+
 function inlineText(text: string) {
  return text.split(/(\*\*[^*]+\*\*|\[[^\]]+\]\([^)]+\))/g).map((part, index) => {
   if (part.startsWith('**') && part.endsWith('**')) {
@@ -23,7 +25,7 @@ function inlineText(text: string) {
 export function articleMetadata(article: Article, locale: Locale = 'cs') {
  const a = localizedArticle(article, locale)
  const metadata = pageMetadata(a.seoTitle, a.description, articlePath(a), locale)
- const cover = a.image ?? a.cardImage
+ const cover = a.image ?? a.figures?.[1] ?? a.cardImage
  const image = cover && {
   url: absoluteUrl(cover.src),
   width: cover.width,
@@ -53,8 +55,12 @@ export function ArticlePage({ article, locale = 'cs' }: { article: Article; loca
  const category = articleCategory(a)
  const bodyImage = a.bodyImage
  // Initial publication date; update modification dates only with substantive changes.
- const schema = {'@context':'https://schema.org','@type':'Article',headline:a.title,description:a.description,datePublished:a.publishedAt,dateModified:a.publishedAt,image:absoluteUrl(a.image?.src ?? a.cardImage?.src ?? '/profilfoto.png'),url:absoluteUrl(href(articlePath(a))),inLanguage:locale,mainEntityOfPage:absoluteUrl(href(articlePath(a))),author:{'@type':'Person',name:'Ing. Aleš Vachuška',url:absoluteUrl('/')},publisher:{'@type':'Person',name:'Ing. Aleš Vachuška',url:absoluteUrl('/')}}
+ const schema = {'@context':'https://schema.org','@type':'Article',headline:a.title,description:a.description,datePublished:a.publishedAt,dateModified:a.publishedAt,image:absoluteUrl(a.image?.src ?? a.figures?.[1]?.src ?? a.cardImage?.src ?? '/profilfoto.png'),url:absoluteUrl(href(articlePath(a))),inLanguage:locale,mainEntityOfPage:absoluteUrl(href(articlePath(a))),author:{'@type':'Person',name:'Ing. Aleš Vachuška',url:absoluteUrl('/')},publisher:{'@type':'Person',name:'Ing. Aleš Vachuška',url:absoluteUrl('/')}}
  return <main id="main-content" className="shell"><Link className="back-link" href={href("/clanky")}>{t("← Všechny články")}</Link><article><header className="landing-hero"><h1>{a.title}</h1>
+ {a.publishedAt && <div className="article-date">
+  {publicationLabels[locale]}{' '}
+  <time dateTime={a.publishedAt}>{new Intl.DateTimeFormat(locale, { dateStyle: 'long', timeZone: 'UTC' }).format(new Date(a.publishedAt))}</time>
+ </div>}
  {a.image && <Image
   className="article-image article-image-hero"
   src={a.image.src}
@@ -69,12 +75,17 @@ export function ArticlePage({ article, locale = 'cs' }: { article: Article; loca
   if (block.type === 'figure') {
    const image = a.figures?.[block.imageIndex]
    if (!image) return null
-   return <figure key={index} className="article-figure">
+   const figure = <figure className="article-figure">
     <a href={image.src}>
-     <Image className="article-image article-image-inline" src={image.src} width={image.width} height={image.height} alt={image.alt[locale]} sizes="(max-width: 844px) 100vw, 780px" />
+     <Image className="article-image article-image-inline" src={image.src} width={image.width} height={image.height} alt={image.alt[locale]} sizes={block.disclosure ? "(max-width: 844px) 100vw, 780px" : "(max-width: 1244px) 100vw, 1180px"} />
     </a>
     <figcaption><strong>{block.caption}</strong><br />{inlineText(block.source)}</figcaption>
    </figure>
+   if (block.disclosure) return <details key={index} className="article-figure-details">
+    <summary>{block.disclosure}</summary>
+    {figure}
+   </details>
+   return <div key={index} className="article-figure-wide">{figure}</div>
   }
   if (block.type === 'table') return <div key={index} className="overflow-x-auto">
    <table className="w-full text-left">

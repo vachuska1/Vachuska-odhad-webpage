@@ -1,6 +1,5 @@
 import type { Locale } from '@/lib/i18n'
 
-export const articlesPublishedAt = "2026-11-01"
 export const articleCategories = [
  { id: 'inheritance', title: 'Dědické řízení', servicePath: '/odhad-pro-dedicke-rizeni', serviceLabel: 'Ocenění pro dědické řízení', enquiryType: 'Dědictví' },
  { id: 'settlement', title: 'Vypořádání a rozdělení majetku', servicePath: '/odhad-vyporadani-majetku', serviceLabel: 'Ocenění pro vypořádání majetku', enquiryType: 'Vypořádání majetku' },
@@ -9,7 +8,7 @@ export const articleCategories = [
  { id: 'tax', title: 'Daně a nemovitosti', servicePath: '/odhad-pro-vlastni-potrebu', serviceLabel: 'Ocenění pro vlastní potřebu', enquiryType: 'Pro vlastní potřebu' },
 ] as const
 export type ArticleCategory = typeof articleCategories[number]['id']
-export type ArticleBlock = { type: 'heading' | 'subheading' | 'paragraph'; text: string; id?: string } | { type: 'list'; items: string[] } | { type: 'figure'; imageIndex: number; caption: string; source: string } | { type: 'table'; headers: string[]; rows: string[][] }
+export type ArticleBlock = { type: 'heading' | 'subheading' | 'paragraph'; text: string; id?: string } | { type: 'list'; items: string[] } | { type: 'figure'; imageIndex: number; caption: string; source: string; disclosure?: string } | { type: 'table'; headers: string[]; rows: string[][] }
 type ArticleImage = {
  src: `/${string}.webp`
  width: number
@@ -118,12 +117,13 @@ export const articles: Article[] = [
       {
         "type": "figure",
         "imageIndex": 2,
+        "disclosure": "Zobrazit ukázku regulativů z Všenor",
         "caption": "Obrázek č. 3 – Ukázka regulativů ploch bydlení individuálního (BI)",
         "source": "Zdroj: [Územní plán Všenory, textová část](https://www.vsenory.cz/evt_file.php?file=2245&original=UP_Vsenory_2022_textova_cast.pdf)."
       },
       {
         "type": "paragraph",
-        "text": "Zařazení do zastavitelné plochy je jedním z předpokladů výstavby. Před stavbou rodinného domu je třeba ověřit konkrétní regulativy, přístup k pozemku a podmínky pro povolení záměru."
+        "text": "Například ve Všenorech citovaný plán u rodinných domů v zastavitelných plochách BI připouští nejvýše dvě nadzemní podlaží a podkroví a zároveň stanovuje výškový limit 12 m. Zařazení do zastavitelné plochy je jedním z předpokladů výstavby. Před stavbou rodinného domu je třeba ověřit konkrétní regulativy, přístup k pozemku a podmínky pro povolení záměru."
       },
       {
         "type": "heading",
@@ -257,13 +257,13 @@ export const articles: Article[] = [
     ],
     "category": "personal",
     "cardImage": {
-      "src": "/images/clanky/uzemni-plan-po.webp",
-      "width": 1536,
-      "height": 1024,
+      "src": "/images/clanky/uzemni-plan-nahled.webp",
+      "width": 736,
+      "height": 414,
       "alt": {
-        "cs": "Modelový plán po změně. A je v ploše pro bydlení, C ve výrobě a skladování a E v koridoru obchvatu.",
-        "en": "Model plan after the change. A is designated for housing, C for industry and storage, and E lies in the bypass corridor.",
-        "de": "Modellplan nach der Änderung. A liegt in der Wohnbaufläche, C in der Fläche für Produktion und Lagerung und E im Korridor der Umgehungsstraße."
+        "cs": "Sousední pozemky A a B po změně územního plánu",
+        "en": "Neighbouring plots A and B after the land-use plan change",
+        "de": "Benachbarte Grundstücke A und B nach der Änderung des Flächennutzungsplans"
       }
     }
   },
@@ -274,7 +274,7 @@ export const articles: Article[] = [
     "description": "Potřebujete odhad nemovitosti pro notáře? Zjistěte, jak probíhá ocenění pro dědictví a jaké podklady potřebujete.",
     "intro": "Pokud je součástí dědictví nemovitost (rodinný dům, chata či chalupa, byt nebo pozemky), bude notář požadovat doložení její obvyklé ceny. K tomu zpravidla slouží písemný odhad nemovitosti.",
     "category": "inheritance",
-    publishedAt: articlesPublishedAt,
+    publishedAt: "2026-10-06",
     image: {
       "src": "/images/clanky/01_dedictvi_postup.webp",
       "width": 1175,
@@ -341,7 +341,7 @@ export const articles: Article[] = [
     "description": "Cena odhadu pro notáře je individuální. Zjistěte, na čem závisí a jak získat konkrétní cenu před zahájením zpracování.",
     "intro": "Cena odhadu se stanovuje individuálně podle druhu nemovitosti a rozsahu ocenění. Jinak náročné je ocenění běžného bytu a jinak rodinného domu s více pozemky nebo souboru zemědělských nemovitostí.",
     "category": "inheritance",
-    publishedAt: articlesPublishedAt,
+    publishedAt: "2026-10-09",
     image: {
       "src": "/images/clanky/02_dedictvi_cena.webp",
       "width": 1175,
@@ -383,7 +383,7 @@ export const articles: Article[] = [
     "description": "Je možné zpracovat odhad nemovitosti pro notáře bez osobní prohlídky? Kdy postačí fotografie a další podklady?",
     "intro": "Ano, v řadě případů lze odhad pro dědické řízení zpracovat i bez osobní prohlídky nemovitosti. Záleží především na jejím charakteru a dostupných podkladech.",
     "category": "inheritance",
-    publishedAt: articlesPublishedAt,
+    publishedAt: "2026-10-12",
     image: {
       "src": "/images/clanky/03_dedictvi_bez_prohlidky.webp",
       "width": 1175,
@@ -457,7 +457,7 @@ export const articles: Article[] = [
     "description": "Jaké podklady jsou potřeba pro odhad nemovitosti pro notáře? Fotografie, parcely, list vlastnictví a datum úmrtí.",
     "intro": "Pro první domluvu stačí základní údaje o nemovitosti. Ostatní podklady si případně upřesníme.",
     "category": "inheritance",
-    publishedAt: articlesPublishedAt,
+    publishedAt: "2026-10-15",
     image: {
       "src": "/images/clanky/04_dedictvi_podklady-orez.webp",
       "width": 1175,
@@ -501,7 +501,7 @@ export const articles: Article[] = [
     "description": "Stačí notáři běžný odhad nemovitosti, nebo je nutný znalecký posudek? Vysvětlení rozdílu a doporučený postup.",
     "intro": "**Pro běžné dědické řízení zpravidla není nutné nechávat zpracovat znalecký posudek.** K doložení obvyklé ceny nemovitosti může postačovat písemný odhad od odhadce nemovitostí.",
     "category": "inheritance",
-    publishedAt: articlesPublishedAt,
+    publishedAt: "2026-10-18",
     image: {
       "src": "/images/clanky/05_dedictvi_znalecky_posudek-orez.webp",
       "width": 1175,
@@ -551,7 +551,7 @@ export const articles: Article[] = [
     "description": "Ocenění polí, luk, zahrad, stavebních pozemků a spoluvlastnických podílů pro notáře.",
     "intro": "Součástí dědictví mohou být také pozemky, například orná půda, louky, zahrady, stavební nebo lesní pozemky. Často se jedná o větší počet parcel, případně pouze o spoluvlastnické podíly.",
     "category": "inheritance",
-    publishedAt: articlesPublishedAt,
+    publishedAt: "2026-10-21",
     image: {
       "src": "/images/clanky/06_dedictvi_pozemky-orez.webp",
       "width": 1175,
@@ -601,7 +601,7 @@ export const articles: Article[] = [
     "description": "Proč se nemovitost při dědictví oceňuje ke dni úmrtí a jak se zohledňují skutečné prodeje a vývoj cen?",
     "intro": "Při dědickém řízení se nemovitosti oceňují ke dni úmrtí zůstavitele. Toto datum je rozhodující pro stanovení jejich obvyklé ceny, bez ohledu na to, kdy se samotný odhad zpracovává.",
     "category": "inheritance",
-    publishedAt: articlesPublishedAt,
+    publishedAt: "2026-10-24",
     image: {
       "src": "/images/clanky/07_dedictvi_datum_umrti-orez.webp",
       "width": 1175,
@@ -647,7 +647,7 @@ export const articles: Article[] = [
     "description": "Potřebujete ocenit dům nebo byt při rozvodu? Odhad jako podklad pro vypořádání společného jmění manželů.",
     "intro": "Pokud je součástí společného jmění (SJ, dříve v katastru označovaného jako SJM) rodinný dům, byt, pozemky nebo jiné nemovitosti, je při rozvodu důležité stanovit jejich hodnotu.\n\nPísemný odhad může sloužit jako podklad pro dohodu o rozdělení majetku, vyplacení jednoho z manželů nebo další jednání o majetkovém vypořádání.",
     "category": "settlement",
-    publishedAt: articlesPublishedAt,
+    publishedAt: "2026-10-27",
     image: {
       "src": "/images/clanky/08_rozvod_sjm-orez.webp",
       "width": 1175,
@@ -733,7 +733,7 @@ export const articles: Article[] = [
     "description": "Jak určit hodnotu nemovitosti při vyplacení spoluvlastníka? Odhad domu, bytu nebo pozemku pro majetkové vyrovnání.",
     "intro": "Pokud nemovitost vlastní více osob a jeden ze spoluvlastníků chce ostatní vyplatit, je důležité nejprve stanovit její hodnotu.\n\nTypicky se jedná o rodinný dům, byt, rekreační nemovitost nebo pozemky ve spoluvlastnictví sourozenců či dalších příbuzných.",
     "category": "settlement",
-    publishedAt: articlesPublishedAt,
+    publishedAt: "2026-10-30",
     image: {
       "src": "/images/clanky/09_spoluvlastnicky_podil-orez.webp",
       "width": 1175,
@@ -819,7 +819,7 @@ export const articles: Article[] = [
     "description": "Potřebujete rozdělit domy, byty nebo pozemky mezi spoluvlastníky? Odhad pomůže stanovit jejich hodnotu pro dohodu.",
     "intro": "Při vypořádání společného majetku se často řeší více nemovitostí současně, například rodinný dům, byt, rekreační objekt nebo několik pozemků.\n\nPísemný odhad umožňuje stanovit hodnotu jednotlivých nemovitostí a poskytuje podklad pro jejich rozdělení mezi spoluvlastníky.",
     "category": "settlement",
-    publishedAt: articlesPublishedAt,
+    publishedAt: "2026-11-02",
     image: {
       "src": "/images/clanky/10_rozdeleni_nemovitosti-orez.webp",
       "width": 1175,
@@ -869,7 +869,7 @@ export const articles: Article[] = [
     "description": "Chcete prodat dům, byt nebo pozemek? Zjistěte, proč nestačí porovnat realitní inzeráty a jak určit tržní cenu.",
     "intro": "Pokud plánujete prodej rodinného domu, bytu nebo pozemku, jednou z prvních otázek bývá, za jakou cenu nemovitost nabídnout.",
     "category": "sale",
-    publishedAt: articlesPublishedAt,
+    publishedAt: "2026-11-05",
     image: {
       "src": "/images/clanky/11_prodejni_cena-orez.webp",
       "width": 1175,
@@ -923,7 +923,7 @@ export const articles: Article[] = [
     "description": "Kupujete dům, byt nebo pozemek? Nezávislý odhad Vám pomůže posoudit, zda nabídková cena odpovídá trhu.",
     "intro": "Při koupi rodinného domu, bytu nebo pozemku nemusí být jednoduché posoudit, zda požadovaná cena odpovídá jeho skutečné hodnotě.",
     "category": "sale",
-    publishedAt: articlesPublishedAt,
+    publishedAt: "2026-11-08",
     image: {
       "src": "/images/clanky/12_koupe_predrazena_nemovitost-orez.webp",
       "width": 1175,
@@ -973,7 +973,7 @@ export const articles: Article[] = [
     "description": "Zajímá Vás aktuální hodnota domu, bytu nebo pozemku? Odhad na základě skutečně realizovaných prodejů.",
     "intro": "Nemovitost nemusíte hned prodávat, abyste potřebovali znát její hodnotu. Odhad může posloužit například při rozdělování majetku mezi děti nebo další členy rodiny ještě za vašeho života, při rodinných dohodách, rozhodování o investicích nebo jednoduše pro vlastní přehled.",
     "category": "personal",
-    publishedAt: articlesPublishedAt,
+    publishedAt: "2026-11-11",
     image: {
       "src": "/images/clanky/13_soucasna_hodnota.webp",
       "width": 1175,

@@ -403,7 +403,13 @@ html {scroll-padding-top:182px;}
 .article-image {display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:5px;}
 .article-image-hero {max-width:800px;margin-bottom:22px;}
 .article-image-inline {margin-top:28px;}
+.article-date {margin:-8px 0 20px;font-size:.9rem;color:#566e5d;}
+html[data-theme="dark"] .article-date {color:var(--dark-muted);}
 .article-figure {margin:24px 0;}
+.article-figure-wide {width:min(1180px,calc(100vw - 64px));}
+.article-figure-details {margin:18px 0;}
+.article-figure-details summary {cursor:pointer;font-weight:600;}
+@media(max-width:767px) {.article-figure-wide {width:100%;}}
 .article-figure .article-image {aspect-ratio:auto;margin:0;}
 .article-figure figcaption {margin-top:8px;font-size:0.9rem;}
 .article-body {max-width:780px;margin-bottom:36px;}

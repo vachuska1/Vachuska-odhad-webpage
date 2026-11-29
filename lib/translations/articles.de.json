@@ -930,12 +930,13 @@
       {
         "type": "figure",
         "imageIndex": 2,
+        "disclosure": "Beispielvorgaben aus Všenory anzeigen",
         "caption": "Abbildung 3 – Beispiel für Vorgaben in einem Gebiet für Einfamilienhäuser (BI)",
         "source": "Quelle: [Flächennutzungsplan Všenory, Textteil](https://www.vsenory.cz/evt_file.php?file=2245&original=UP_Vsenory_2022_textova_cast.pdf)."
       },
       {
         "type": "paragraph",
-        "text": "Die Ausweisung als Wohnbaufläche ist ein Kriterium für die Bebaubarkeit. Prüfen Sie auch die konkreten Vorgaben, die Zufahrt und die Voraussetzungen für die Genehmigung."
+        "text": "Der zitierte Plan von Všenory erlaubt beispielsweise in BI-Bauflächen für Einfamilienhäuser höchstens zwei oberirdische Geschosse und ein Dachgeschoss bei einer maximalen Höhe von 12 m. Die Ausweisung als Wohnbaufläche ist ein Kriterium für die Bebaubarkeit. Prüfen Sie auch die konkreten Vorgaben, die Zufahrt und die Voraussetzungen für die Genehmigung."
       },
       {
         "type": "heading",
